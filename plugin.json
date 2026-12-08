@@ -1,7 +1,7 @@
 {
   "$schema": "https://antigravity.google/schemas/v1/plugin.json",
   "name": "lawstronaut",
-  "displayName": "Lawstronaut-Legal-Research",
+  "displayName": "Lawstronaut Legal Research",
   "version": "0.1.0",
   "description": "Search legislation, regulations, and court decisions across jurisdictions, and retrieve source documents for legal research directly in Antigravity.",
   "logo": "assets/lawstronaut-icon.png",
@@ -23,5 +23,6 @@
     "legal-research",
     "legislation",
     "case-law"
-  ]
+  ],
+  "license": "MIT"
 }

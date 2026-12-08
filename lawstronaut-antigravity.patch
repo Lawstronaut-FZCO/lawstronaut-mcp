@@ -1,0 +1,382 @@
+diff --git a/LICENSE b/LICENSE
+index 88d19cb..ad7f6eb 100644
+--- a/LICENSE
++++ b/LICENSE
+@@ -1,37 +1,30 @@
+-Proprietary License
+-
+-Copyright (c) 2026 Lawstronaut FZCO. All rights reserved.
+-
+-This repository, the Lawstronaut MCP Server (including configuration,
+-documentation, examples, and related materials), and access to the
+-Lawstronaut MCP service are proprietary to Lawstronaut FZCO.
+-
+-USE OF THE SERVICE
+-
+-Access to and use of the Lawstronaut MCP service requires a valid, paid
+-subscription (or other commercial agreement) with Lawstronaut FZCO. Without
+-a valid subscription or agreement, you may not use the service, call its
+-tools, or consume its data.
+-
+-This license does not grant you any right to use the Lawstronaut MCP
+-service free of charge.
+-
+-SOFTWARE AND MATERIALS IN THIS REPOSITORY
+-
+-Subject to the subscription requirement above, you may use the materials
+-in this repository solely to connect authorized clients to the Lawstronaut
+-MCP service under your valid subscription.
+-
+-You may not:
+-
+-- use the Lawstronaut MCP service without a valid paid subscription or
+-  commercial agreement;
+-- sublicense, sell, rent, or redistribute the service or its outputs as a
+-  competing product or uncontrolled public free offering;
+-- remove or obscure proprietary notices; or
+-- reverse engineer, except to the extent such restriction is prohibited
+-  by applicable law.
+-
+-All rights not expressly granted are reserved by Lawstronaut FZCO.
+-
+-For subscription and commercial terms, see https://lawstronaut.com
++MIT License
++
++Copyright (c) 2026 Lawstronaut FZCO
++
++Permission is hereby granted, free of charge, to any person obtaining a copy
++of this software and associated documentation files (the "Software"), to deal
++in the Software without restriction, including without limitation the rights
++to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
++copies of the Software, and to permit persons to whom the Software is
++furnished to do so, subject to the following conditions:
++
++The above copyright notice and this permission notice shall be included in all
++copies or substantial portions of the Software.
++
++THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
++IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
++FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
++AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
++LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
++OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
++SOFTWARE.
++
++Scope
++
++The MIT License applies to the plugin manifests, configuration files,
++configuration examples, and documentation in this repository. It does not
++grant rights to the hosted Lawstronaut MCP service, server implementation,
++API, legal database, or outputs from those services. Use of the hosted service
++and data remains subject to a Lawstronaut subscription or other commercial
++agreement. Lawstronaut names, logos and trademarks are not licensed by MIT.
+diff --git a/README.md b/README.md
+index 2ab9cef..7162cfc 100644
+--- a/README.md
++++ b/README.md
+@@ -9,7 +9,7 @@ Connect [lawstronaut](https://mcp.lawstronaut.com) to Claude, ChatGPT, Cursor, a
+ [![Model Context Protocol](https://img.shields.io/badge/MCP-compatible-7137FF)](https://modelcontextprotocol.io)
+ [![Auth](https://img.shields.io/badge/auth-OAuth_2.0_-10A37F)](#authentication--scopes)
+ [![Documentation](https://img.shields.io/badge/documentation-latest-7137FF)](https://lawstronaut.com/products/lawstronaut-mcp)
+-[![License: Proprietary](https://img.shields.io/badge/license-Proprietary-red)](./LICENSE)
++[![Plugin files: MIT](https://img.shields.io/badge/plugin%20files-MIT-green)](./LICENSE)
+ 
+  [Authentication](#Authentication) . [Setup](#setup) · [Tools](#tools)
+ 
+diff --git a/antigravity/LICENSE b/antigravity/LICENSE
+new file mode 100644
+index 0000000..ad7f6eb
+--- /dev/null
++++ b/antigravity/LICENSE
+@@ -0,0 +1,30 @@
++MIT License
++
++Copyright (c) 2026 Lawstronaut FZCO
++
++Permission is hereby granted, free of charge, to any person obtaining a copy
++of this software and associated documentation files (the "Software"), to deal
++in the Software without restriction, including without limitation the rights
++to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
++copies of the Software, and to permit persons to whom the Software is
++furnished to do so, subject to the following conditions:
++
++The above copyright notice and this permission notice shall be included in all
++copies or substantial portions of the Software.
++
++THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
++IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
++FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
++AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
++LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
++OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
++SOFTWARE.
++
++Scope
++
++The MIT License applies to the plugin manifests, configuration files,
++configuration examples, and documentation in this repository. It does not
++grant rights to the hosted Lawstronaut MCP service, server implementation,
++API, legal database, or outputs from those services. Use of the hosted service
++and data remains subject to a Lawstronaut subscription or other commercial
++agreement. Lawstronaut names, logos and trademarks are not licensed by MIT.
+diff --git a/antigravity/README.md b/antigravity/README.md
+new file mode 100644
+index 0000000..8a04527
+--- /dev/null
++++ b/antigravity/README.md
+@@ -0,0 +1,28 @@
++# Lawstronaut Legal Research for Antigravity
++
++Use Lawstronaut's remote MCP server to find legislation, regulations and
++court decisions, and retrieve links to official sources.
++
++## Install and configure
++
++From a checkout of this repository, run:
++
++```shell
++agy plugin validate --strict ./antigravity
++agy plugin install ./antigravity
++```
++
++Open `/plugin` in Antigravity, enable Lawstronaut, and enter the OAuth 2.0
++client ID and client secret issued for your Lawstronaut subscription.
++For manual OAuth credentials, register
++`https://antigravity.google/oauth-callback` as the redirect URI on the
++Lawstronaut OAuth client. Keep credentials out of the repository and enter them
++only in Antigravity's setup prompt.
++
++Try: “Find the official text of the EU AI Act and link to the source.”
++
++## Licence
++
++The manifest, configuration and documentation are MIT-licensed. The hosted
++MCP service and legal database are not covered and still require an active
++Lawstronaut subscription or other commercial agreement. See [LICENSE](LICENSE).
+diff --git a/antigravity/assets/lawstronaut-icon.png b/antigravity/assets/lawstronaut-icon.png
+new file mode 100644
+index 0000000000000000000000000000000000000000..88cdf02d6b93b58d6a3cdaad85963654b7824942
+GIT binary patch
+literal 2780
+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
+
+literal 0
+HcmV?d00001
+
+diff --git a/antigravity/mcp_config.json b/antigravity/mcp_config.json
+new file mode 100644
+index 0000000..617e939
+--- /dev/null
++++ b/antigravity/mcp_config.json
+@@ -0,0 +1,23 @@
++{
++  "mcpServers": {
++    "search": {
++      "url": "https://mcp.lawstronaut.com",
++      "oauth": {
++        "clientId": "${LAWSTRONAUT_CLIENT_ID}",
++        "clientSecret": "${LAWSTRONAUT_CLIENT_SECRET}"
++      },
++      "variables": [
++        {
++          "name": "LAWSTRONAUT_CLIENT_ID",
++          "title": "Lawstronaut OAuth client ID",
++          "link": "https://dev-portal.filerskeepersapi.co"
++        },
++        {
++          "name": "LAWSTRONAUT_CLIENT_SECRET",
++          "title": "Lawstronaut OAuth client secret",
++          "link": "https://dev-portal.filerskeepersapi.co"
++        }
++      ]
++    }
++  }
++}
+diff --git a/antigravity/mcp_config.json.rtf b/antigravity/mcp_config.json.rtf
+deleted file mode 100644
+index b0bf8af..0000000
+--- a/antigravity/mcp_config.json.rtf
++++ /dev/null
+@@ -1,30 +0,0 @@
+-{\rtf1\ansi\ansicpg1252\cocoartf2868
+-\cocoatextscaling0\cocoaplatform0{\fonttbl\f0\fswiss\fcharset0 Helvetica;}
+-{\colortbl;\red255\green255\blue255;}
+-{\*\expandedcolortbl;;}
+-\paperw11900\paperh16840\margl1440\margr1440\vieww11520\viewh8400\viewkind0
+-\pard\tx720\tx1440\tx2160\tx2880\tx3600\tx4320\tx5040\tx5760\tx6480\tx7200\tx7920\tx8640\pardirnatural\partightenfactor0
+-
+-\f0\fs24 \cf0 \{\
+-  "mcpServers": \{\
+-    "search": \{\
+-      "url": "https://mcp.lawstronaut.com",\
+-      "oauth": \{\
+-        "clientId": "$\{LAWSTRONAUT_CLIENT_ID\}",\
+-        "clientSecret": "$\{LAWSTRONAUT_CLIENT_SECRET\}"\
+-      \},\
+-      "variables": [\
+-        \{\
+-          "name": "LAWSTRONAUT_CLIENT_ID",\
+-          "title": "Lawstronaut OAuth client ID",\
+-          "link": "https://dev-portal.filerskeepersapi.co"\
+-        \},\
+-        \{\
+-          "name": "LAWSTRONAUT_CLIENT_SECRET",\
+-          "title": "Lawstronaut OAuth client secret",\
+-          "link": "https://dev-portal.filerskeepersapi.co"\
+-        \}\
+-      ]\
+-    \}\
+-  \}\
+-\}}
+\ No newline at end of file
+diff --git a/antigravity/plugin.json b/antigravity/plugin.json
+new file mode 100644
+index 0000000..d7749ac
+--- /dev/null
++++ b/antigravity/plugin.json
+@@ -0,0 +1,28 @@
++{
++  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
++  "name": "lawstronaut",
++  "displayName": "Lawstronaut Legal Research",
++  "version": "0.1.0",
++  "description": "Search legislation, regulations, and court decisions across jurisdictions, and retrieve source documents for legal research directly in Antigravity.",
++  "logo": "assets/lawstronaut-icon.png",
++  "suggestedPrompts": [
++    "Show me which jurisdictions I can search with Lawstronaut.",
++    "Find recent UK court decisions on data protection and link to the source judgments.",
++    "Find the official text of the EU AI Act and link to the source."
++  ],
++  "author": {
++    "name": "Lawstronaut",
++    "url": "https://lawstronaut.com"
++  },
++  "homepage": "https://lawstronaut.com/mcp",
++  "repository": "https://github.com/Lawstronaut-FZCO/lawstronaut-mcp",
++  "keywords": [
++    "legal",
++    "regulations",
++    "legal database",
++    "legal-research",
++    "legislation",
++    "case-law"
++  ],
++  "license": "MIT"
++}
+diff --git a/antigravity/plugin.json.rtf b/antigravity/plugin.json.rtf
+deleted file mode 100644
+index e756499..0000000
+--- a/antigravity/plugin.json.rtf
++++ /dev/null
+@@ -1,34 +0,0 @@
+-{\rtf1\ansi\ansicpg1252\cocoartf2868
+-\cocoatextscaling0\cocoaplatform0{\fonttbl\f0\fswiss\fcharset0 Helvetica;}
+-{\colortbl;\red255\green255\blue255;}
+-{\*\expandedcolortbl;;}
+-\paperw11900\paperh16840\margl1440\margr1440\vieww11520\viewh8400\viewkind0
+-\pard\tx720\tx1440\tx2160\tx2880\tx3600\tx4320\tx5040\tx5760\tx6480\tx7200\tx7920\tx8640\pardirnatural\partightenfactor0
+-
+-\f0\fs24 \cf0 \{\
+-  "$schema": "https://antigravity.google/schemas/v1/plugin.json",\
+-  "name": "lawstronaut",\
+-  "displayName": "Lawstronaut-Legal-Research\'94,\
+-  "version": "0.1.0",\
+-  "description": "Search legislation, regulations, and court decisions across jurisdictions, and retrieve source documents for legal research directly in Antigravity.",\
+-  "logo": "assets/lawstronaut-icon.png",\
+-  "suggestedPrompts": [\
+-    "Show me which jurisdictions I can search with Lawstronaut.",\
+-    "Find recent UK court decisions on data protection and link to the source judgments.",\
+-    "Find the official text of the EU AI Act and link to the source."\
+-  ],\
+-  "author": \{\
+-    "name": "Lawstronaut",\
+-    "url": "https://lawstronaut.com"\
+-  \},\
+-  "homepage": "https://lawstronaut.com/mcp",\
+-  "repository": "https://github.com/Lawstronaut-FZCO/lawstronaut-mcp",\
+-  "keywords": [\
+-    "legal",\
+-    "regulations",\
+-    "legal database",\
+-    "legal-research",\
+-    "legislation",\
+-    "case-law"\
+-  ]\
+-\}}
+\ No newline at end of file
+diff --git a/plugin.json b/plugin.json
+index c25e680..d7749ac 100644
+--- a/plugin.json
++++ b/plugin.json
+@@ -1,7 +1,7 @@
+ {
+   "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+   "name": "lawstronaut",
+-  "displayName": "Lawstronaut-Legal-Research",
++  "displayName": "Lawstronaut Legal Research",
+   "version": "0.1.0",
+   "description": "Search legislation, regulations, and court decisions across jurisdictions, and retrieve source documents for legal research directly in Antigravity.",
+   "logo": "assets/lawstronaut-icon.png",
+@@ -23,5 +23,6 @@
+     "legal-research",
+     "legislation",
+     "case-law"
+-  ]
+-}
+\ No newline at end of file
++  ],
++  "license": "MIT"
++}
