@@ -23,6 +23,7 @@ Try: “Find the official text of the EU AI Act and link to the source.”
 
 ## Licence
 
-The manifest, configuration and documentation are MIT-licensed. The hosted
-MCP service and legal database are not covered and still require an active
-Lawstronaut subscription or other commercial agreement. See [LICENSE](LICENSE).
+The distributed Antigravity plugin, including its icon, is available under the
+[MIT License](LICENSE). The hosted Lawstronaut MCP service, API and legal
+database are separate commercial offerings and remain subject to a
+subscription or other agreement.

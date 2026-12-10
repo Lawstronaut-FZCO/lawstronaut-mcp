@@ -9,7 +9,7 @@ Connect [lawstronaut](https://mcp.lawstronaut.com) to Claude, ChatGPT, Cursor, a
 [![Model Context Protocol](https://img.shields.io/badge/MCP-compatible-7137FF)](https://modelcontextprotocol.io)
 [![Auth](https://img.shields.io/badge/auth-OAuth_2.0_-10A37F)](#authentication--scopes)
 [![Documentation](https://img.shields.io/badge/documentation-latest-7137FF)](https://lawstronaut.com/products/lawstronaut-mcp)
-[![License: Proprietary](https://img.shields.io/badge/license-Proprietary-red)](./LICENSE)
+[![License: MIT](https://img.shields.io/badge/license-MIT-green)](./LICENSE)
 
  [Authentication](#Authentication) . [Setup](#setup) · [Tools](#tools)
 
@@ -358,3 +358,10 @@ Any client that supports **MCP Streamable HTTP** can connect with:
 All tools are read-only. OAuth tokens are issued with scope `mcp:tools:read`. Tool listing is public; tool calls require authentication.
 
 ---
+
+## Licence
+
+The files distributed in this repository, including the Antigravity plugin
+and its icon, are available under the [MIT License](./LICENSE). The hosted
+Lawstronaut MCP service, API and legal database are separate commercial
+offerings and remain subject to a subscription or other agreement.

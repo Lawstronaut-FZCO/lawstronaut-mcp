@@ -19,12 +19,3 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
-
-Scope
-
-The MIT License applies to the plugin manifests, configuration files,
-configuration examples, and documentation in this repository. It does not
-grant rights to the hosted Lawstronaut MCP service, server implementation,
-API, legal database, or outputs from those services. Use of the hosted service
-and data remains subject to a Lawstronaut subscription or other commercial
-agreement. Lawstronaut names, logos and trademarks are not licensed by MIT.
